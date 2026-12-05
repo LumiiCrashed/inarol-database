@@ -25,10 +25,9 @@
 - Ascenso Dorado (Regate, Fuego)
 - Mariposa del Caos G5 (Tiro, Fuego)
 - Estallido Áureo G3 (Tiro de Bloqueo, Fuego)
-- Llamarada Purificadora N3 (Tiro, Fuego)
+- Llamarada Purificadora N3 (Tiro Largo, Fuego)
 
 **Supertécnicas Combinadas:**
-- Marca Áurea (Tiro, Aire, 2J) \[[[Enoc Vigilis]]\]
 - Tormenta Dorada (Tiro, Fuego, 2J) \[[[Luke Storm ⭐]]\]
 - Colisionador Caótico (Tiro, Fuego, 2J) \[[[Arthur Athanon ⭐]]\]
 

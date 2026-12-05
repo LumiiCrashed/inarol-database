@@ -3,7 +3,7 @@
 **Edad:** 21
 **Altura:** 1.81m
 **Posición:** Pivote / Lateral Izquierdo / Defensa Central
-**Pierna Hábil:** Diestra
+**Pierna Hábil:** Zurda
 **Afinidad:** Bosque
 **Equipos:** [[Bayer Leverkusen]]
 **Nacionalidad:** Japonesa

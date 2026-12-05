@@ -8,7 +8,7 @@
 **Pierna Hábil:** Ambidiestra
 **Afinidad:** Neutro
 **Equipos:** [[Divine Fleet, Fallen Order]]
-**Nacionalidad:** Inglesa, Japonesa*
+**Nacionalidad:** Inglesa, Japonesa
 **Talento:** "Sólo Brillo Yo." (Roba talentos positivos)
 
 ## Información de Personaje:
