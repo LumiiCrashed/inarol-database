@@ -4,16 +4,19 @@
 
 POR [[Lucy Goodchain]]
 LI [[Rocío (Roc) Featherfly]]
-DFC
-DFC
-LD
-MCD
-MC
-MC
-EI
-DC
-ED
+DFC [[Anton Gauss]]
+DFC [[Gwen Blades]]
+LD [[Adam Khaslana ⭐]]
+MI [[Lucius Cage]]
+MC [[Coral Marlow]]
+MC [[Sciel Bernal]]
+MD [[Neria Shadorai]]
+DC [[Luke Storm ⭐]]
+DC [[Galbren Bloodstone]]
 
 
-## Resultado:
-
+## Resultado: 3-1
+1-0 Pingüinos Salvajes ([[Luke Storm ⭐]], [[Galbren Bloodstone]])
+2-0 Explosión de Alma ([[Lucius Cage]])
+2-1 Revanador Abismal ([[Leech Stormbringer (Artorias)]])
+3-1 Vendaval de la Bestia ([[Luke Storm ⭐]], [[Rocío (Roc) Featherfly]])

@@ -1,0 +1,34 @@
+## Información Básica:
+
+***Jugador de la liga inglesa, ha vivido 4 años en la sombra. Tras el ataque de Fallen Order, a pesar de estar en contra en un inicio... ha pasado a formar parte de sus filas.***
+
+**Edad:** 20
+**Altura:** 1,74
+**Posición:** Interior
+**Pierna Hábil:** Derecha
+**Afinidad:** Montaña
+**Equipos:** [[First Order, Fallen Order]] (Cadete)
+**Nacionalidad:** ???
+**Talento:** Astucia Vulpina
+
+## Información de Futbolista:
+
+**Espíritu Guerrero:** Zorro Demoníaco, Kyuubi
+**Afinidad de Espíritu Guerrero:** Fuego
+**Técnica de EG:** No tiene (EG-A)
+**Técnica de Armadura:** ???
+
+
+**Supertécnicas Individuales:**
+- Nueve Colas (Robo, Montaña)
+- Lanza Espiritual (Tiro Largo, Bosque)
+- Engaño Supremo (Regate, Montaña)
+
+**Supertécnicas Combinadas:**
+- ???
+
+**Supertácticas Propias:**
+- ???
+
+## Atuendos:
+

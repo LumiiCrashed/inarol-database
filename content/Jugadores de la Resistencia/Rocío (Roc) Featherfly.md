@@ -29,7 +29,7 @@
 - Ninguna
 
 **Supertácticas Propias:**
-- Ninguna
+- Vendaval de la Bestia (Tiro, Aire, 2J) \[[[Luke Storm ⭐]]\]
 
 ## Atuendos:
 

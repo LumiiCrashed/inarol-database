@@ -29,6 +29,7 @@
 - Espada de la Esperanza (Tiro, Fuego, 3J) \[[[David Gradsmith]],[[Adam Khaslana ⭐]]\]
 - Tormenta Dorada (Tiro, Fuego, 2J) \[[[Harmony Aurias ⭐]]\]
 - Pingüinos Salvajes (Tiro, Bosque, 2J) \[[[Galbren Bloodstone]]\]
+- Vendaval de la Bestia (Tiro, Aire, 2J) \[[[Rocío (Roc) Featherfly]]]
 
 
 **Supertácticas Propias:**

@@ -7,7 +7,7 @@
 3) [[Scott Barton (Kaiba)]]
 4) -
 5) -
-6) -
+6) [[Daene (Viserion)]]
 7) [[Zhao Jing Qing (Tianlong)]]
 8) -
 9) [[Rumi Mitsuba (Rayquaza)]]
