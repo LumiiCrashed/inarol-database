@@ -15,7 +15,7 @@
 11) -
 
 ### Fanáticos:
- 12)  [[Renzo Novan (Kyuubi)]]
+ 12)  [[Renzo Novan]]
  13) [[Markus Feingold (Midas)]]
  
 

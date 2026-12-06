@@ -7,7 +7,7 @@
 **Posición:** Interior
 **Pierna Hábil:** Derecha
 **Afinidad:** Montaña
-**Equipos:** [[First Order, Fallen Order]] (Cadete)
+**Equipos:** [[First Order, Fallen Order]] (Cadete, anteriormente), [[Leicester City]]
 **Nacionalidad:** ???
 **Talento:** Astucia Vulpina
 
@@ -32,3 +32,8 @@
 
 ## Atuendos:
 
+Aspecto Usual
+![[Renzo S3 Real.png|200]]
+
+Máscara
+![[Renzo S3.png|200]]

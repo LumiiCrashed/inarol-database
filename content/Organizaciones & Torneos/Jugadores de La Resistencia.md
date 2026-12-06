@@ -44,3 +44,4 @@ Lista de jugadores de La Resistencia por dorsal.
 42) [[Vanja Dragović]]
 43) [[Oliver Therion]]
 44) [[Rem Nightwing]]
+45) [[Renzo Novan]]
