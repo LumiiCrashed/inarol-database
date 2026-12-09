@@ -15,7 +15,7 @@
 
 **Espíritu Guerrero:** Emperatriz de la Esencia, Clayia \[[[Espíritu Artificial]], Especial\]
 **Afinidad de Espíritu Guerrero:** Neutro
-**Técnica de EG:** Conexión Mística (Supertáctica): "Invocad toda vuestra fuerza, vasallos míos."
+**Técnica de EG:** Conexión Mística (Supertáctica): "Invocad toda vuestra fuerza."
 - Comparte poder a sus aliados.
 - Los aliados siguen las órdenes de la Emperatriz.
 **Técnica de Armadura:** Mariposa del Orden $\rightarrow$ Mariposa Esencial (Tiro, Neutro)
