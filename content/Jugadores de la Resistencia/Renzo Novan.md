@@ -13,8 +13,8 @@
 
 ## Información de Futbolista:
 
-**Espíritu Guerrero:** Zorro Demoníaco, Kyuubi
-**Afinidad de Espíritu Guerrero:** Fuego
+**Espíritu Guerrero:** Zorro Demoníaco, Kyuubi \[[[Espíritu Artificial]]]
+**Afinidad de Espíritu Guerrero:** Fuego 
 **Técnica de EG:** No tiene (EG-A)
 **Técnica de Armadura:** ???
 
