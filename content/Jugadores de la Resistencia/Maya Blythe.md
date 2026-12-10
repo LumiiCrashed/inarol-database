@@ -20,6 +20,7 @@
 **Supertécnicas Individuales:**
 - Cúpula Psíquica G3 (Defensa, Bosque)
 - Alas de Mariposa N2 (Regate, Aire)
+- Torbellino Mental (Tiro Encadenado, Bosque)
 
 **Supertécnicas Combinadas:**
 - Ataque Omega (Tiro, Neutro, 3J) \[[[Zhial Cruz]],[[Cassia Augusta ⭐]]\]

@@ -22,8 +22,6 @@
 **Supertécnicas Individuales:**
 - Vitral del Vacío G3 (Defensa, Neutro)
 - Muro de la Ambrosía G3 (Bloqueo, Aire)
-- Ascenso Dorado (Regate, Fuego)
-- Mariposa del Caos G5 (Tiro, Fuego)
 - Estallido Áureo G3 (Tiro de Bloqueo, Fuego)
 - Llamarada Purificadora N3 (Tiro Largo, Fuego)
 

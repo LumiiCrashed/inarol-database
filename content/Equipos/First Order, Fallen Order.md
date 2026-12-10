@@ -15,7 +15,7 @@
 11) -
 
 ### Fanáticos:
- 12)  [[Renzo Novan]]
+ 12)  [[Renzo Novan]] (Antiguamente)
  13) [[Markus Feingold (Midas)]]
  
 
